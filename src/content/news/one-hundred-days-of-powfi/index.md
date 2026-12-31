@@ -46,7 +46,7 @@ Staking started very quickly, much faster than I’d expected, which was delight
 
 From there, it took until November 16th to reach 14 million, and three days later we announced that more than 10% of all circulating ALPH had been staked.
 
-Powfi also received some early upgrades. Staking came to the mobile wallet in the first week, Goldshell users integrated Powfi allowing users to stake through their own platform on September 29th, and the Powfi SDK was made open source on October 5th. 
+Powfi also received some early upgrades. Staking came to the mobile wallet in the first week, [Goldshell](https://x.com/goldshellminer/status/2104848655891214531) users integrated Powfi allowing users to stake through their own platform on September 29th, and the Powfi SDK was made open source on October 5th. 
 
 In November, we announced rewards for 58 contributions made during the testnet, which is a strong reminder of just how many people had a hand in making Powfi what it is today. Again, thank you!
 
@@ -68,6 +68,8 @@ Between December 18th and 29th, the total amount staked dropped by around 730,00
 
 * ETH’s highest staking percentage is 36%
 * BNB’s highest staking percentage is 22.5%
+
+Both of these figures are ATH and took years to reach.
 
 ## There are Numbers I’d Rather Not Publish
 
@@ -97,11 +99,11 @@ Let me reiterate - we have no control over price and the crypto market. What we 
 
 Over the past 100 days, plenty of cool things have happened around Powfi, and a few of them stick out:
 
-* The Defiant, IMHO one of the top 3 crypto media outlets in the world, carried our launch press release. 
-* DefiLlama listed Powfi within three days. 
+* The Defiant, IMHO one of the top 3 crypto media outlets in the world, carried our [launch press release.](https://thedefiant.io/news/press-releases/alephium-launches-powfi-bringing-concentrated-liquidity-and-liquid-staking-to-proof-of-work) 
+* [DefiLlama](https://defillama.com/protocol/powfi) listed Powfi within three days. 
 * On October 2nd, we published the first edition of Block by Block, our dev update, which has kept you posted on every fix, feature, and work in progress since.
 * Powfi's docs moved to a [home of their own](https://docs.powfi.alephium.org/).
-* MEXC published an article on how Powfi sends value back to the base layer. 
+* MEXC [published](https://blog.mexc.com/mexc-creators/inside-powfi-why-alephiums-defi-architecture-routes-value-back-to-the-base-layer/) an article on how Powfi sends value back to the base layer. 
 * On November 8th, Alephium's mainnet turned five, and for the first time we got to celebrate a birthday with Powfi live (I'd call that a pretty good present).
 
 After 100 days, we also know that Powfi works, and works well. You can stake, swap, provide liquidity, and watch fees turn into buybacks and burns, all on a Proof of Work chain. This was a unique premise for a PoW chain, and we delivered it.
